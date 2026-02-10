@@ -1,0 +1,32 @@
+:root {
+  --color-main-bg: #f9fafb;
+  --color-card-bg: #ffffff;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+  --color-text-links: #2563eb;
+  /*status*/
+  --color-active-text: #065f46;
+  --color-active-bg: #d1fae5;
+  --color-inactive-text: #850e0e;
+  --color-inactive-bg: #fff6f6;
+  --color-skill-main-text: #1e40af;
+  --color-skill-main-bg: #dbeafe;
+  --color-skill-text: #111827;
+  --color-skill-bg: #f9fafb;
+
+  --color-borders: #d1d5db;
+
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+  --font-size-xl: 24px;
+  --font-size-lg: 18px;
+  --font-size-md: 16px;
+  --font-size-sm: 14px;
+  --font-size-xs: 12px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-main-bg);
+  color: black;
+}
