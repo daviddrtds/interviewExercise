@@ -1,0 +1,132 @@
+.user-list-container {
+  width: 100%;
+  padding: 24px 16px;
+}
+
+.user-list-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.home-search-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+.user-back-home {
+  color: var(--color-text-secondary);
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-borders);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 8px;
+  padding: 8px 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.user-back-home:hover {
+  color: var(--color-text-links);
+  background-color: var(--color-main-bg);
+}
+
+.user-list-search {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.user-list-search input {
+  width: 100%;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border: 1px solid var(--color-borders);
+  border-radius: 8px;
+}
+
+.user-list-search input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  box-shadow: var(--color-shadow);
+  background-color: var(--color-card-bg);
+}
+
+.user-table th,
+.user-table td {
+  padding: 16px 24px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.user-table th {
+  display: none;
+}
+
+.user-table th:last-child,
+.user-table td:last-child {
+  width: 1%;
+  white-space: nowrap;
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.pagination-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  align-self: center;
+}
+
+.pagination-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination-buttons button {
+  color: var(--color-text-secondary);
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-borders);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 4px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.pagination-buttons button:not(:disabled):hover {
+  color: var(--color-text-links);
+  background-color: var(--color-main-bg);
+}
+
+.pagination-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (min-width: 900px) {
+  .user-list-container {
+    padding: 24px;
+  }
+
+  .user-list-search input {
+    width: 300px;
+  }
+  .user-table th {
+    display: table-cell;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    border-bottom: 1px solid var(--color-borders);
+  }
+}

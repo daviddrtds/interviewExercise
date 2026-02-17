@@ -36,7 +36,16 @@
     "school": null,
     "title": "UX Designer",
     "main_skill": "Figma",
-    "secondary_skills": ["Prototyping", "User Research", "Wireframing"],
+    "secondary_skills": [
+      "Prototyping",
+      "User Research",
+      "Wireframing",
+      "Wireframing",
+      "Wireframing",
+      "Wireframing",
+      "Wireframing",
+      "Wireframing"
+    ],
     "description": "Design is not just what it looks like, it's how it works.",
     "active": false,
     "phone_number": "(619) 345-8387"

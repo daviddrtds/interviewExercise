@@ -1,0 +1,7 @@
+.loading-text {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 80px;
+  color: var(--color-text-secondary);
+}

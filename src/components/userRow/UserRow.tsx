@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import type { User } from "../../types/user";
 import "./UserRow.css";
 
@@ -7,32 +7,50 @@ type Props = {
 };
 
 export default function UserRow({ user }: Props) {
+  const location = useLocation();
+
   return (
-    <div className="user-row-container">
-      <div className="user-row">
+    <tr className="user-row-container">
+      {/* img+name+(mail mobile) */}
+      <td className="user-image-name-email-container">
         <div className="user-row-img">
-          <img src={user.avatar} alt="avatar of the user" />
+          <img src={user.avatar} alt="user avatar" />
         </div>
 
-        <div className="user-row-name">
-          {`${user.first_name} ${user.last_name}`}
+        <div className="user-name-email-container">
+          <div className="user-row-name">
+            {user.first_name} {user.last_name}
+          </div>
+
+          <div className="user-row-email-mobile">{user.email}</div>
         </div>
+      </td>
 
-        <div className="user-row-email">{user.email}</div>
-        {user.phone_number ? (
-          <div className="user-row-phone">{user.phone_number}</div>
-        ) : null}
+      {/* mail desktop */}
+      <td className="user-row-email-desktop">{user.email}</td>
 
+      <td className="user-row-phone-desktop">
+        {user.phone_number ? user.phone_number : "-"}
+      </td>
+
+      <td>
         <div
-          className={`user-row-status-${user.active ? "active" : "inactive"}`}
+          className={`user-row-status ${user.active ? "active" : "inactive"}`}
         >
-          {user.active ? "Active" : "Inactive"}
+          <span className="status-text">
+            {user.active ? "Active" : "Inactive"}
+          </span>
         </div>
+      </td>
 
-        <div className="user-row-button">
-          <Link to={`/users/${user.id}`}>View</Link>
-        </div>
-      </div>
-    </div>
+      <td>
+        <Link
+          className="user-row-view-button"
+          to={`/users/${user.id}${location.search}`}
+        >
+          View
+        </Link>
+      </td>
+    </tr>
   );
 }

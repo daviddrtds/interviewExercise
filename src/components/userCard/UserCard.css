@@ -1,0 +1,117 @@
+.user-card {
+  background-color: var(--color-card-bg);
+  box-shadow: var(--color-shadow);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.user-card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px solid var(--color-borders);
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+}
+
+.user-card-img img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+.user-card-name {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.user-card-title {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.user-card-status {
+  padding: 4px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.active {
+  color: var(--color-active-text);
+  background-color: var(--color-active-bg);
+}
+.inactive {
+  color: var(--color-inactive-text);
+  background-color: var(--color-inactive-bg);
+}
+
+.user-card-body {
+  font-size: var(--font-size-sm);
+}
+
+.user-card-details {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.user-card-label {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-weight: 700;
+}
+.user-card-value {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.user-card-skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 24px 0;
+}
+
+.user-card-skill-main {
+  color: var(--color-skill-main-text);
+  background-color: var(--color-skill-main-bg);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.user-card-skill-sec {
+  color: var(--color-skill-text);
+  background-color: var(--color-skill-bg);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.user-card-description {
+  font-style: italic;
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
+  color: var(--color-text-secondary);
+  background-color: var(--color-skill-bg);
+}
+
+@media (min-width: 600px) {
+  .user-card {
+    padding: 40px;
+  }
+}
