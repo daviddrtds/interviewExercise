@@ -5,7 +5,9 @@ export default function HomePage() {
   return (
     <div className="home-container">
       <div className="home-card">
-        <h1 className="home-title">Welcome to the User Management System</h1>
+        <h1 className="home-title">
+          Welcome to the User Information Viewer System
+        </h1>
 
         <Link to="/users" className="home-button">
           View Users
